@@ -1,0 +1,6 @@
+uint8 channel_address
+uint8[] data
+---
+bool success
+uint32 dji_return_code
+string message

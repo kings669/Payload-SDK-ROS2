@@ -1,0 +1,9 @@
+builtin_interfaces/Time stamp
+bool core_initialized
+bool telemetry_initialized
+bool flight_control_initialized
+bool gimbal_initialized
+bool liveview_initialized
+bool hms_initialized
+bool low_speed_data_initialized
+string last_error

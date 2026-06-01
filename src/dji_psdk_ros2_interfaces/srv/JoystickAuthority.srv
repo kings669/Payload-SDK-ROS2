@@ -1,0 +1,5 @@
+bool enable
+---
+bool success
+uint32 dji_return_code
+string message

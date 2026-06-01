@@ -1,0 +1,6 @@
+uint8 camera_position
+uint8 camera_source
+---
+bool success
+uint32 dji_return_code
+string message

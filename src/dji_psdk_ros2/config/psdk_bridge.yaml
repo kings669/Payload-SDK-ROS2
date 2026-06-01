@@ -1,0 +1,15 @@
+dji_psdk_bridge:
+  ros__parameters:
+    use_mock_adapter: true
+    enable_telemetry: true
+    enable_flight_control: false
+    enable_gimbal: true
+    enable_hms: true
+    enable_liveview: false
+    enable_low_speed_data: false
+    telemetry_rate_hz: 10.0
+    status_rate_hz: 1.0
+    liveview_camera_position: 1
+    liveview_camera_source: 0
+    frame_id_body: "dji_native_body"
+    frame_id_gimbal: "dji_native_gimbal"

@@ -1,0 +1,10 @@
+uint8 mount_position
+uint8 rotation_mode
+float32 pitch_deg
+float32 roll_deg
+float32 yaw_deg
+float64 duration_sec
+---
+bool success
+uint32 dji_return_code
+string message
