@@ -1,0 +1,3 @@
+[submodule "third_party/Payload-SDK"]
+	path = third_party/Payload-SDK
+	url = https://github.com/dji-sdk/Payload-SDK.git
